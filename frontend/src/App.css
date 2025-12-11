@@ -1,0 +1,235 @@
+/* RESET Y BASE */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #root { width: 100%; min-height: 100vh; }
+
+/* ESTRUCTURA PRINCIPAL */
+.app-container {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: #181818;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.app-header {
+  background: #bd1839;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.app-header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+}
+
+/* BOTONES HEADER */
+.header-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.header-btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.login-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.register-btn {
+  background: #e6414a;
+  color: white;
+  border: 2px solid #e6414a;
+}
+
+/* CONTENIDO */
+.main-content { flex: 1; width: 100%; }
+
+/* SECCIÓN BIENVENIDA */
+.welcome-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.welcome-section h2 {
+  color: #e6414a;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.welcome-section > p {
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+/* TARJETAS */
+.action-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid rgba(230, 65, 74, 0.2);
+}
+
+.card h3 {
+  color: #e6414a;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+.card-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #e6414a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.card-btn.disabled {
+  background: #666;
+  cursor: not-allowed;
+}
+
+/* SECCIÓN INFO */
+.Info {
+  padding: 40px 20px;
+}
+
+.Info h2 {
+  color: #e6414a;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+.lista {
+  list-style: none;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0;
+  display: grid;
+  gap: 15px;
+}
+
+.lista li {
+  background: rgba(189, 24, 57, 0.15);
+  padding: 15px 20px;
+  border-left: 5px solid #e6414a;
+  border-radius: 0 5px 5px 0;
+}
+
+/* FOOTER */
+.app-footer {
+  background: #bd1839;
+  padding: 20px;
+  text-align: center;
+  margin-top: auto;
+}
+
+.app-footer p {
+  color: white;
+  font-size: 1rem;
+}
+
+/* PÁGINAS DE AUTH */
+.auth-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.auth-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid rgba(230, 65, 74, 0.2);
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #e6414a;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #444;
+  border-radius: 5px;
+  color: white;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 15px;
+  background: #e6414a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-links {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.auth-links a {
+  color: #e6414a;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .header-buttons { flex-direction: column; align-items: center; gap: 10px; }
+  .header-btn { width: 80%; }
+  .action-cards { grid-template-columns: 1fr; }
+  .app-header h1 { font-size: 1.6rem; }
+  .Info h2, .welcome-section h2 { font-size: 1.5rem; }
+  .lista { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .header-btn { width: 90%; padding: 10px; }
+  .app-header { padding: 20px 15px; }
+  .auth-container { padding: 20px 15px; }
+}

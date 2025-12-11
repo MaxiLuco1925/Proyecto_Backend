@@ -1,0 +1,190 @@
+/* Estilos específicos para la gestión de reservas - Tema Oscuro */
+
+/* Contenedor principal de la lista */
+.lista-reservas {
+    background: rgba(30, 30, 30, 0.95);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    margin-top: 2rem;
+    border: 1px solid #333;
+}
+
+/* Tabla de Reservas */
+.tabla-reservas {
+    width: 100%;
+    border-collapse: collapse;
+    color: #e0e0e0;
+}
+
+.tabla-reservas th,
+.tabla-reservas td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+.tabla-reservas th {
+    background-color: #252525;
+    color: #646cff;
+    /* Acento del tema principal */
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.tabla-reservas tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Badges de Estado */
+.estado {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-align: center;
+    display: inline-block;
+}
+
+.estado.reservado {
+    background-color: rgba(100, 108, 255, 0.2);
+    color: #646cff;
+    /* Azul/Violeta */
+    border: 1px solid rgba(100, 108, 255, 0.4);
+}
+
+.estado.completada {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #81c784;
+    /* Verde suave */
+    border: 1px solid rgba(76, 175, 80, 0.4);
+}
+
+.estado.anulada {
+    background-color: rgba(244, 67, 54, 0.2);
+    color: #e57373;
+    /* Rojo suave */
+    border: 1px solid rgba(244, 67, 54, 0.4);
+}
+
+.estado.no-asisten {
+    background-color: rgba(255, 152, 0, 0.2);
+    color: #ffb74d;
+    /* Naranja */
+    border: 1px solid rgba(255, 152, 0, 0.4);
+}
+
+/* Botones de Acción en Tabla */
+.acciones {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-editar,
+.btn-eliminar {
+    background: transparent;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 0.4rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 1.1rem;
+}
+
+.btn-editar:hover {
+    background-color: rgba(100, 108, 255, 0.1);
+    border-color: #646cff;
+}
+
+.btn-eliminar:hover {
+    background-color: rgba(244, 67, 54, 0.1);
+    border-color: #f44336;
+}
+
+/* Formulario de Reserva */
+.form-section {
+    background: #242424;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #444;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-reserva .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-reserva label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #ccc;
+    font-weight: 500;
+}
+
+.form-reserva input,
+.form-reserva select,
+.form-reserva textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: #fff;
+    font-family: inherit;
+}
+
+.form-reserva input:focus,
+.form-reserva select:focus,
+.form-reserva textarea:focus {
+    outline: none;
+    border-color: #646cff;
+    box-shadow: 0 0 0 2px rgba(100, 108, 255, 0.2);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-guardar {
+    flex: 1;
+    background-color: #646cff;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-guardar:hover {
+    background-color: #535bf2;
+}
+
+.btn-cancelar {
+    flex: 1;
+    background-color: transparent;
+    color: #ccc;
+    border: 1px solid #444;
+    padding: 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-cancelar:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tabla-reservas {
+        display: block;
+        overflow-x: auto;
+    }
+}
